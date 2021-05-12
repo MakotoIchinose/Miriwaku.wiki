@@ -5,7 +5,6 @@ To anticipate frequently asked questions, here are the questions that are most l
 **No.** Despite the project requires you to install Visual Studio, it's only used to properly compile all the C++ code that is used for the project
 
 
-### Do 
 
 
 ### Can I use Unreal Engine that I downloaded from Epic Games Launcher?
